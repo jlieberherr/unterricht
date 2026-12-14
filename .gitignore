@@ -1,0 +1,7 @@
+/ressourcen/logo.png
+
+# lokale Editor-Einstellungen (Pfade, Logo)
+/.vscode/settings.json
+
+# erzeugte PDFs (werden mit build.ps1 aus den .typ-Dateien gebaut)
+*.pdf

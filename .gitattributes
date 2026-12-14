@@ -1,0 +1,8 @@
+# Textdateien mit einheitlichen Zeilenenden (LF im Repo, auf Windows CRLF ausgecheckt)
+* text=auto
+
+# Binärdateien nie verändern
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
